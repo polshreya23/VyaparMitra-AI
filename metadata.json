@@ -1,0 +1,6 @@
+{
+  "name": "VyaparMitra AI",
+  "description": "AI-powered voice-first government registration navigator guiding Indian MSMEs through Udyam Registration with multilingual Gemini assistance, deterministic regulatory rules, document review, and downloadable decision packs.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
